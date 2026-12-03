@@ -1,0 +1,1 @@
+Fixed a bug where weekends evaporated before the coffee went cold; root cause traced to Monday, now deprecated in favour of a second Sunday.
